@@ -1,0 +1,31 @@
+=== COMENZI PORNIRE ===
+
+# Gemini (cloud):
+python agent.py
+
+# Ollama (local):
+$env:LLM_PROVIDER="ollama"; python agent.py
+
+
+=== ÎNTREBĂRI PENTRU GEMINI (CLOUD) ===
+
+Salut! Ce poți face pentru mine?
+
+Cum va fi vremea în Suceava în următoarele 5 zile și care este temperatura medie maximă?
+
+Care a fost temperatura minimă și maximă în Roman între 2026-12-01 și 2026-12-05?
+
+Compară temperatura maximă de azi din Roman cu cea din Roma, Italia.
+
+Cum este vremea în OrasInexistent123?
+
+Multumesc!
+
+
+=== ÎNTREBĂRI PENTRU OLLAMA (LOCAL) ===
+
+Cum va fi vremea în Suceava în următoarele 3 zile?
+
+Care este prognoza meteo pentru București pe 4 zile?
+
+Calculează minimul, maximul și media pentru temperaturile: 10.5, 20.0, 15.2, 8.3.
